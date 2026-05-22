@@ -1,0 +1,14 @@
+{
+  "name": "My Mod",
+  "version": "1.0.0",
+  "description": "My description",
+  "nexusId": 441,
+  "author": "Author",
+  "categories": ["User Interface"],
+  "requiredInstallFiles": [
+    {
+      "source": "data\\x64",
+      "destination": "x64"
+    }
+  ]
+}

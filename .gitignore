@@ -1,0 +1,19 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Bundler
+dist/
+dev/
+*.zip
+*.7z 
+
+# Mod Source 
+fomod/
+bundler.config.json

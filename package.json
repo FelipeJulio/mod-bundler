@@ -1,0 +1,9 @@
+{
+  "name": "my-mod",
+  "type": "module",
+  "scripts": {
+    "new": "node bundler.js new",
+    "dev": "node bundler.js dev",
+    "dist": "node bundler.js dist"
+  }
+}
