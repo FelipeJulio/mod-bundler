@@ -1,10 +1,9 @@
 {
-  "name": "My Mod",
+  "name": "Expanded Battlepack",
   "version": "1.0.0",
-  "description": "My description",
+  "description": "Expands Battlepack entry quantity",
   "nexusId": 441,
-  "author": "Author",
-  "categories": ["User Interface"],
+  "author": "FehDead",
   "requiredInstallFiles": [
     {
       "source": "data\\x64",
